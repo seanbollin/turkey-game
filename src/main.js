@@ -1,5 +1,7 @@
 import Phaser from "phaser";
 import GameScene from "./scenes/GameScene.js";
+import PauseScene from "./scenes/PauseScene.js";
+import TitleScene from "./scenes/TitleScene.js";
 import "./style.css";
 
 const config = {
@@ -12,7 +14,9 @@ const config = {
     width: 960,
     height: 540,
   },
-  scene: [GameScene],
+  pixelArt: true,
+  physics: { default: "arcade" },
+  scene: [TitleScene, GameScene, PauseScene],
 };
 
 new Phaser.Game(config);

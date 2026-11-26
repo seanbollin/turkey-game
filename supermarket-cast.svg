@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540">
+  <title>Turkey Game: Supermarket cast</title>
+  <desc>Six original pixel-style character mockups for a top-down supermarket adventure.</desc>
+  <defs>
+    <pattern id="floor" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path fill="#f8e8c8" d="M0 0h24v24H0z"/>
+      <path fill="#efd9b4" d="M0 0h12v12H0zM12 12h12v12H12z"/>
+    </pattern>
+    <g id="card">
+      <rect width="240" height="206" rx="8" fill="#302743"/>
+      <rect x="8" y="8" width="224" height="124" rx="4" fill="url(#floor)"/>
+    </g>
+    <g id="hero">
+      <path fill="#262034" d="M9 4h11v2h3v10h-2v3h3v9h-2v4h-7v-3h-2v3H6v-5H4v-8h3v-3H6V7h3z"/>
+      <path fill="#75402e" d="M9 7h3V6h8v2h1v4h-4v-2h-4v3H8V9h1z"/>
+      <path fill="#f5b681" d="M10 13h3v-2h4v2h4v3h-2v2h-7v-2h-2zM5 21h3v4H5zM21 21h3v4h-3z"/>
+      <path fill="#262034" d="M14 13h1v2h-1zM19 13h1v2h-1z"/>
+      <path fill="#37a899" d="M9 19h11v3h1v5H8v-5h1z"/>
+      <path fill="#ff7563" d="M9 18h12v3h-5v2h-3v-2H9z"/>
+      <path fill="#e1ab6c" d="M8 28h4v2H8zM17 28h4v2h-4z"/>
+      <path fill="#262034" d="M23 17h4V6h2V3h3v3h1v12h-3v3h-4v5h-4v-5h1z"/>
+      <path fill="#a9dce9" d="M28 7h2V5h1v12h-3z"/>
+      <path fill="#fff4d9" d="M30 7h1v8h-1z"/>
+      <path fill="#ffcc6a" d="M24 18h6v2h-6zM24 21h1v3h-1z"/>
+    </g>
+    <g id="granny">
+      <path fill="#262034" d="M8 5h3V2h7v3h4v3h2v9h-2v3h2v6h-2v5h-6v-2h-3v2H7v-5H5v-6h3v-3H6V8h2z"/>
+      <path fill="#eee6ef" d="M11 4h6v3h4v3h1v4h-3v-3h-8v3H8v-4h2V8h1z"/>
+      <path fill="#e6a887" d="M10 12h10v5h-3v2h-5v-2h-2zM6 21h3v4H6zM21 21h3v4h-3z"/>
+      <path fill="#66435d" d="M9 13h5v1h2v-1h5v3h-5v-1h-2v1H9z"/>
+      <path fill="#a86ac0" d="M10 20h10v4h1v4H8v-4h2z"/>
+      <path fill="#ffdc83" d="M13 20h4v2h-4zM10 25h2v2h-2zM17 25h2v2h-2z"/>
+      <path fill="#262034" d="M20 23h15v7h-2v2h-3v-2h-5v2h-3v-2h-2z"/>
+      <path fill="#b8c3d3" d="M21 24h13v4H22v-2h-1z"/>
+      <path fill="#e35e78" d="M20 23h4v1h-4zM25 25h1v2h-1zM29 25h1v2h-1zM32 25h1v2h-1z"/>
+    </g>
+    <g id="coupon">
+      <path fill="#262034" d="M10 5h10v2h3v10h-2v2h3v9h-3v3h-6v-2h-3v2H6v-4H4v-8h4v-3H6V8h4z"/>
+      <path fill="#d5d7ef" d="M9 8h3V6h7v2h2v5h-3v-2h-6v3H8V9h1z"/>
+      <path fill="#c78c71" d="M10 13h11v4h-3v2h-6v-2h-2zM21 21h3v4h-3z"/>
+      <path fill="#372640" d="M10 13h5v2h-5zM17 13h4v2h-4zM15 13h2v1h-2z"/>
+      <path fill="#725ac0" d="M8 20h13v7H7v-5h1z"/>
+      <path fill="#f4b8d4" d="M12 19h7v2h-4v4h-2v-4h-1z"/>
+      <path fill="#262034" d="M2 20h9v2h2v7H3v-2H2z"/>
+      <path fill="#ffdc83" d="M3 21h7v2h2v5H4v-2H3z"/>
+      <path fill="#a05759" d="M5 23h4v1H5zM6 25h4v1H6z"/>
+    </g>
+    <g id="clerk">
+      <path fill="#262034" d="M8 5h13v2h3v4h-2v6h-2v2h4v8h-3v4h-6v-3h-2v3H7v-4H4v-8h4v-2H6V9h2z"/>
+      <path fill="#578d61" d="M9 6h11v2h2v2H8V8h1zM9 19h11v2h2v5H7v-5h2z"/>
+      <path fill="#98634e" d="M9 11h12v5h-3v2h-6v-2H9zM5 22h3v4H5z"/>
+      <path fill="#262034" d="M12 12h2v2h-2zM18 12h2v2h-2z"/>
+      <path fill="#fff0ca" d="M16 20h4v2h-4z"/>
+      <path fill="#262034" d="M23 22h5v-4h7v9h-5v2h-7z"/>
+      <path fill="#8595ae" d="M24 23h5v-4h5v6h-5v2h-5z"/>
+      <path fill="#ff766e" d="M33 20h2v2h-2z"/>
+    </g>
+    <g id="spill">
+      <path fill="#262034" d="M13 5h8v3h4v4h2v7h3v4h4v5h-5v3H9v-2H3v-5h4v-4h3v-7h1V9h2z"/>
+      <path fill="#ea9a37" d="M14 7h6v3h4v4h2v8h3v3h4v2h-6v2H10v-2H5v-2h4v-4h3v-7h1v-4h1z"/>
+      <path fill="#ffcd60" d="M15 9h4v3h4v4h-9v-3h1zM11 22h2v3h-2zM21 23h5v2h-5z"/>
+      <path fill="#533240" d="M14 16h3v4h-3zM21 16h3v4h-3zM17 22h4v2h-4z"/>
+    </g>
+    <g id="turkey">
+      <path fill="#262034" d="M3 11h3V7h5V4h6v2h4v4h3v4h3V8h2V6h5v2h2v7h-3v7h-3v5h-4v4h-6v-3h-5v3H9v-4H6v-5H3z"/>
+      <path fill="#247b92" d="M5 12h3V8h4v7h2V6h3v9h2V8h2v5h2v9H7v-3H5z"/>
+      <path fill="#4db9b0" d="M6 12h2v5H6zM10 9h2v7h-2zM15 7h2v9h-2zM19 11h2v6h-2z"/>
+      <path fill="#805473" d="M13 17h14v-3h2V9h2v-1h3v5h-3v8h-3v4h-5v2h-9v-2h-3v-5h2z"/>
+      <path fill="#ec7a61" d="M30 9h4v3h-2v3h-2z"/>
+      <path fill="#ffcf70" d="M33 12h4v2h-4zM11 28h3v2h-3zM22 28h3v2h-3z"/>
+      <path fill="#262034" d="M32 9h1v1h-1z"/>
+    </g>
+  </defs>
+  <rect width="800" height="540" fill="#201b31"/>
+  <g font-family="monospace">
+    <text x="24" y="42" fill="#fff2d2" font-size="26" font-weight="bold">TURKEY GAME / SUPERMARKET CAST</text>
+    <text x="25" y="66" fill="#c7b9d6" font-size="13">Top-down adventure • front / three-quarter sprite concepts</text>
+    <g fill="#fff2d2" font-size="17" font-weight="bold">
+      <g transform="translate(24 84)">
+        <use href="#card"/><use href="#hero" transform="translate(62 10) scale(3.4)"/>
+        <text x="12" y="156">01  Aisle Knight</text>
+        <text x="12" y="179" fill="#8adecc" font-size="12">HERO / SWORD &amp; RED SCARF</text>
+      </g>
+      <g transform="translate(280 84)">
+        <use href="#card"/><use href="#granny" transform="translate(56 10) scale(3.4)"/>
+        <text x="12" y="156">02  Cart Granny</text>
+        <text x="12" y="179" fill="#f5b5d4" font-size="12">CHARGES STRAIGHT DOWN AISLES</text>
+      </g>
+      <g transform="translate(536 84)">
+        <use href="#card"/><use href="#coupon" transform="translate(74 10) scale(3.4)"/>
+        <text x="12" y="156">03  Coupon Nana</text>
+        <text x="12" y="179" fill="#f5b5d4" font-size="12">FLINGS A FAN OF COUPONS</text>
+      </g>
+      <g transform="translate(24 310)">
+        <use href="#card"/><use href="#clerk" transform="translate(54 10) scale(3.4)"/>
+        <text x="12" y="156">04  Rogue Cashier</text>
+        <text x="12" y="179" fill="#c4e2a8" font-size="12">SWEEPS A BARCODE SCANNER BEAM</text>
+      </g>
+      <g transform="translate(280 310)">
+        <use href="#card"/><use href="#spill" transform="translate(57 10) scale(3.4)"/>
+        <text x="12" y="156">05  Spill Slime</text>
+        <text x="12" y="179" fill="#ffcf70" font-size="12">LEAVES A STICKY TRAIL</text>
+      </g>
+      <g transform="translate(536 310)">
+        <use href="#card"/><use href="#turkey" transform="translate(53 10) scale(3.4)"/>
+        <text x="12" y="156">06  Deli Gobbler</text>
+        <text x="12" y="179" fill="#8adecc" font-size="12">MINIBOSS / FANS TAIL TO WARN</text>
+      </g>
+    </g>
+  </g>
+</svg>
