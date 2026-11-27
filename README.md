@@ -52,3 +52,9 @@ npm run preview
 ```
 
 The production site is generated in `dist/`.
+
+## GitHub Pages
+
+In the repository's **Settings → Pages**, set the source to **GitHub Actions**.
+The Pages workflow builds and deploys the game on pushes to `main`. You can
+also run it manually from the **Actions** tab.
